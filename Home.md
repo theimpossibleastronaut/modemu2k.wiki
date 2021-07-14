@@ -1,1 +1,1 @@
-[![Build Status](https://travis-ci.org/theimpossibleastronaut/modemu2k.svg?branch=master)](https://travis-ci.org/theimpossibleastronaut/modemu2k)
+[![C/C++ CI](https://github.com/theimpossibleastronaut/modemu2k/actions/workflows/c-cpp.yml/badge.svg?branch=master)](https://github.com/theimpossibleastronaut/modemu2k/actions/workflows/c-cpp.yml)
